@@ -1,0 +1,5 @@
+{
+  "name": "AI Image Background Editor",
+  "description": "A powerful tool to edit image backgrounds using Gemini AI. Upload an image and describe the changes you want, like changing the background to white.",
+  "requestFramePermissions": []
+}
